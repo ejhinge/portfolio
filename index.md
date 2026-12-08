@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a sophomore mechanical engineering student on the Cornell University Autonomous Underwater Vehicle Project Team. I work as a manufacturing trainer at the Autodesk Design and Make Space, and am interested in the intersection of design, manufacturing, and mechatronics. I'm looking for an internship for Summer 2027.
